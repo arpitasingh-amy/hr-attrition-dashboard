@@ -1,6 +1,6 @@
 # HR Attrition Analytics & Prediction
 
-**Live app:** [(add your Streamlit link here)](https://arpitasingh-amy-9vmvkasfa3acdeuxuq7num.streamlit.app/)
+**Live app:** https://apka-link.streamlit.app https://arpitasingh-amy-9vmvkasfa3acdeuxuq7num.streamlit.app/
 
 ## Problem
 Which groups of employees leave more often, and what can HR do about it?
